@@ -4,7 +4,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'kingsgloryministry.b-cdn.net',
+        hostname: 'mahimacharitabletrust.b-cdn.net',
         pathname: '**',
       },
        {

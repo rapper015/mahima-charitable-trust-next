@@ -18,7 +18,7 @@ const message = await getWeeklyMessage();
       {/* <TodaysMessage message={message}/> */}
       <AboutSection/>
       {/* <YouTubeVideos/> */}
-      {/* <Gallery/> */}
+      <Gallery/>
     </main>
   );
 }
