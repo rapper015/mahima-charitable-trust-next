@@ -12,7 +12,7 @@ export default function Gallery() {
   return (
     <section id="gallery" className="py-20 px-4 text-center relative bg-white">
       <div className="mx-auto w-full relative z-10">
-        <H1 title="Church Gallery" />
+        <H1 title="Community Development" />
 
         {/* Grid of images */}
         <div className="columns-1 md:columns-3 gap-2 space-y-2 mt-10 relative z-10">

@@ -722,5 +722,29 @@
                 "image": "https://mahimacharitabletrust.b-cdn.net/Ration%20Distributation/20210613_104535.jpg"
             }
         ]
+    },
+    {
+        "id": 8,
+        "title": "Music Workshop",
+        "route": "music-workshop",
+        "thumbnail": [
+            "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.07.49%20PM.jpeg",
+            "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.09.39%20PM%20(2).jpeg",
+            "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.09.39%20PM.jpeg"
+        ],
+        "images": [
+            {
+                "id": 1,
+                "image": "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.07.49%20PM.jpeg"
+            },
+            {
+                "id": 2,
+                "image": "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.09.39%20PM%20(2).jpeg"
+            },
+            {
+                "id": 3,
+                "image": "https://mahimacharitabletrust.b-cdn.net/Music%20Workshop/WhatsApp%20Image%202025-09-26%20at%2010.09.39%20PM.jpeg"
+            }
+        ]
     }
 ]
